@@ -1,0 +1,65 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HCSR1",
+  "title": "BONDS: Provides for a study of the feasibility of establishing a Catastrophe Reinsurance Program which includes the issuance of catastrophe bonds to provide an alternative method for insurance companies to secure reinsurance to cover property damage and casualty losses",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "concurrent study request"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "Withdrawn prior to introduction.",
+      "date": "2025-06-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T18:29:40Z"
+      }
+    },
+    {
+      "description": "Received on 6/3/2025.",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T18:29:40Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Edmond Jordan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Edmond Jordan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.legis.la.gov/Legis/BillSearchListQ.aspx?s=25RS&r=HCSR1*",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:la/government",
+    "name": "Louisiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:la"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T18:29:40Z"
+  }
+}
